@@ -1,0 +1,105 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f0f2f5;
+}
+
+.container{
+
+    width:500px;
+
+    margin:40px auto;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:10px;
+
+    box-shadow:0px 0px 10px rgba(0,0,0,0.2);
+
+}
+
+h1{
+
+    text-align:center;
+
+    margin-bottom:20px;
+
+    color:#333;
+
+}
+
+label{
+
+    display:block;
+
+    margin-top:15px;
+
+    font-weight:bold;
+
+}
+
+input[type=text],
+input[type=email],
+input[type=password],
+textarea,
+select{
+
+    width:100%;
+
+    padding:10px;
+
+    margin-top:5px;
+
+    border:1px solid #ccc;
+
+    border-radius:5px;
+
+}
+
+.gender{
+
+    margin-top:10px;
+
+}
+
+input[type=submit],
+input[type=reset]{
+
+    width:48%;
+
+    padding:12px;
+
+    margin-top:20px;
+
+    border:none;
+
+    border-radius:5px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+}
+
+input[type=submit]{
+
+    background:#007BFF;
+
+    color:white;
+
+}
+
+input[type=reset]{
+
+    background:#dc3545;
+
+    color:white;
+
+}
